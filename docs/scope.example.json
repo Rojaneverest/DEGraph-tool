@@ -1,0 +1,26 @@
+{
+  "_comment": "Example .degraph/scope.json for a large corporate monorepo. Copy this to <corporate_repo>/.degraph/scope.json and edit. See docs/CORPORATE_USAGE.md for the full guide.",
+
+  "scope_dirs": [
+    "data_pipelines/customer_360/",
+    "data_pipelines/risk_models/shared/"
+  ],
+
+  "include": [
+    "**/*.py",
+    "**/*.sql",
+    "**/*.ipynb"
+  ],
+
+  "exclude": [
+    "**/tests/**",
+    "**/test_*.py",
+    "**/*_test.py",
+    "**/conftest.py",
+    "**/notebooks/sandbox/**",
+    "**/notebooks/exploration/**",
+    "**/archive/**",
+    "**/deprecated/**",
+    "**/__pycache__/**"
+  ]
+}
